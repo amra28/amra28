@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 356" width="920" height="356" role="img" aria-label="Amirhosein Rabei — CTO &amp; Lead Developer, .NET 10 Architect, Unity &amp; Spatial AR Engineer">
+  <title>Amirhosein Rabei — Senior .NET &amp; Spatial AR Engineer / CTO at Anatomyar</title>
+  <desc>Architecture workflow overview: Amirhosein Rabei connecting .NET 10 Distributed Systems, AR/XR Computer Vision, and Robotics Visual Tooling to 130,000+ users in production.</desc>
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace; }
+      .note { font-family: 'Segoe Print', 'Bradley Hand', Georgia, 'Times New Roman', serif; font-style: italic; }
+      .flow-amber { stroke-dasharray: 7 19; animation: dashMove 2.6s linear infinite; }
+      .flow-cyan  { stroke-dasharray: 7 19; animation: dashMove 2.2s linear infinite; }
+      .flow-green { stroke-dasharray: 6 18; animation: dashMove 2.4s linear infinite; }
+      .pulse-ring { transform-origin: 556px 30px; animation: radarPing 2.4s ease-out infinite; }
+      .out-pulse  { transform-origin: 892px 168px; animation: radarPing 2.8s ease-out infinite; }
+      @keyframes dashMove {
+        to { stroke-dashoffset: -52; }
+      }
+      @keyframes radarPing {
+        0%   { transform: scale(0.8); opacity: 0.9; }
+        80%  { transform: scale(2.3); opacity: 0; }
+        100% { transform: scale(2.3); opacity: 0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .flow-amber, .flow-cyan, .flow-green, .pulse-ring, .out-pulse { animation: none; }
+      }
+    </style>
+
+    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#1D2436"/>
+    </pattern>
+
+    <linearGradient id="amberCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD000"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+
+    <linearGradient id="nodeSurface" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#151926"/>
+      <stop offset="100%" stop-color="#0F131D"/>
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="18%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="82%" cy="50%" r="34%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Outer Blueprint Canvas -->
+  <rect x="2" y="2" width="916" height="352" rx="16" fill="#0B0D13" stroke="#1E2638" stroke-width="1.5"/>
+  <rect x="3" y="3" width="914" height="350" rx="15" fill="url(#dotGrid)"/>
+  <rect x="3" y="3" width="914" height="350" rx="15" fill="url(#glowLeft)"/>
+  <rect x="3" y="3" width="914" height="350" rx="15" fill="url(#glowRight)"/>
+
+  <!-- Top Telemetry Header -->
+  <circle cx="28" cy="30" r="4.5" fill="#EF4444" opacity="0.85"/>
+  <circle cx="43" cy="30" r="4.5" fill="#F59E0B" opacity="0.85"/>
+  <circle cx="58" cy="30" r="4.5" fill="#10B981" opacity="0.85"/>
+  <text x="76" y="34" class="mono" font-size="11.5" fill="#64748B">workflow · amirhosein-rabei.sln · net10.0 + unity-xr</text>
+
+  <!-- Availability Status Badge -->
+  <rect x="538" y="16" width="354" height="28" rx="14" fill="#0D1F1C" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="556" cy="30" r="5" fill="#10B981" class="pulse-ring"/>
+  <circle cx="556" cy="30" r="4" fill="#10B981"/>
+  <text x="570" y="34" class="sans" font-size="11" font-weight="600" fill="#D1FAE5">Open to .NET, AR/XR &amp; Tech-Lead Roles · Iran / Remote</text>
+
+  <!-- Bezier Connector Wires: Trigger -> 3 Pipelines -->
+  <g fill="none" stroke-width="2" stroke-linecap="round">
+    <!-- Base wires -->
+    <path d="M 276 162 C 312 162, 310 100, 348 100" stroke="#4C3575"/>
+    <path d="M 276 162 C 310 162, 314 188, 348 188" stroke="#155E75"/>
+    <path d="M 276 162 C 312 162, 310 276, 348 276" stroke="#784E0D"/>
+
+    <!-- Animated flowing packets -->
+    <path d="M 276 162 C 312 162, 310 100, 348 100" stroke="#C084FC" class="flow-amber"/>
+    <path d="M 276 162 C 310 162, 314 188, 348 188" stroke="#00E5FF" class="flow-cyan"/>
+    <path d="M 276 162 C 312 162, 310 276, 348 276" stroke="#FFD000" class="flow-amber"/>
+
+    <!-- Base wires: 3 Pipelines -> Production Output -->
+    <path d="M 606 100 C 638 100, 636 168, 668 168" stroke="#4C3575"/>
+    <path d="M 606 188 C 636 188, 638 168, 668 168" stroke="#155E75"/>
+    <path d="M 606 276 C 638 276, 636 168, 668 168" stroke="#134E4A"/>
+
+    <!-- Animated flowing packets to Output -->
+    <path d="M 606 100 C 638 100, 636 168, 668 168" stroke="#A855F7" class="flow-green"/>
+    <path d="M 606 188 C 636 188, 638 168, 668 168" stroke="#00E5FF" class="flow-cyan"/>
+    <path d="M 606 276 C 638 276, 636 168, 668 168" stroke="#10B981" class="flow-green"/>
+  </g>
+
+  <!-- LEFT TRIGGER CARD: Amirhosein Rabei -->
+  <rect x="28" y="76" width="248" height="172" rx="13" fill="url(#amberCard)"/>
+  <text x="46" y="101" class="mono" font-size="10" font-weight="700" fill="#451A03" letter-spacing="0.6">TRIGGER · 5+ YRS IN PRODUCTION</text>
+  <text x="46" y="133" class="sans" font-size="25" font-weight="800" fill="#090B10">Amirhosein</text>
+  <text x="46" y="161" class="sans" font-size="25" font-weight="800" fill="#090B10">Rabei</text>
+  <text x="46" y="188" class="sans" font-size="12.5" font-weight="700" fill="#1C1917">CTO @ Anatomyar · Senior Eng.</text>
+  <text x="46" y="208" class="sans" font-size="11.5" font-weight="600" fill="#292524">C# / .NET 10 · Unity AR/XR · CV</text>
+  <text x="46" y="229" class="mono" font-size="10.5" font-weight="600" fill="#451A03">architects, ships &amp; scales end-to-end</text>
+  <circle cx="276" cy="162" r="6" fill="#0B0D13" stroke="#FFD000" stroke-width="3"/>
+
+  <!-- Handwritten Annotation under Trigger Card -->
+  <text x="32" y="282" class="note" font-size="13" fill="#FBBF24">idea: turn textbooks &amp; heavy APIs into live systems?</text>
+  <path d="M 152 291 C 166 306, 186 312, 208 311" fill="none" stroke="#FBBF24" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M 203 307 L 210 311 L 203 315" fill="none" stroke="#FBBF24" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="218" y="315" class="note" font-size="13" fill="#38BDF8">shipped to 1,200+ schools.</text>
+
+  <!-- CENTER PIPELINE 1: .NET 10 & Distributed Systems -->
+  <rect x="348" y="62" width="258" height="76" rx="10" fill="url(#nodeSurface)" stroke="#283147" stroke-width="1.2"/>
+  <rect x="348" y="62" width="5" height="76" rx="2.5" fill="#A855F7"/>
+  <text x="366" y="82" class="mono" font-size="10" font-weight="600" fill="#C084FC">pipeline 01 · backend &amp; cloud</text>
+  <text x="366" y="103" class="sans" font-size="14" font-weight="700" fill="#F8FAFC">.NET 10 &amp; Distributed Systems</text>
+  <text x="366" y="122" class="sans" font-size="11" fill="#94A3B8">YARP Gateway · Clean Arch · Redis Lua · SQL</text>
+  <circle cx="348" cy="100" r="4.5" fill="#0B0D13" stroke="#A855F7" stroke-width="2.5"/>
+  <circle cx="606" cy="100" r="4.5" fill="#A855F7"/>
+
+  <!-- CENTER PIPELINE 2: Spatial AR & Computer Vision -->
+  <rect x="348" y="150" width="258" height="76" rx="10" fill="url(#nodeSurface)" stroke="#283147" stroke-width="1.2"/>
+  <rect x="348" y="150" width="5" height="76" rx="2.5" fill="#00E5FF"/>
+  <text x="366" y="170" class="mono" font-size="10" font-weight="600" fill="#38BDF8">pipeline 02 · spatial &amp; ai engine</text>
+  <text x="366" y="191" class="sans" font-size="14" font-weight="700" fill="#F8FAFC">AR / XR &amp; Computer Vision</text>
+  <text x="366" y="210" class="sans" font-size="11" fill="#94A3B8">Unity · Custom CV Engine · AR Foundation</text>
+  <circle cx="348" cy="188" r="4.5" fill="#0B0D13" stroke="#00E5FF" stroke-width="2.5"/>
+  <circle cx="606" cy="188" r="4.5" fill="#00E5FF"/>
+
+  <!-- CENTER PIPELINE 3: Robotics & Visual Tooling -->
+  <rect x="348" y="238" width="258" height="76" rx="10" fill="url(#nodeSurface)" stroke="#283147" stroke-width="1.2"/>
+  <rect x="348" y="238" width="5" height="76" rx="2.5" fill="#FFB800"/>
+  <text x="366" y="258" class="mono" font-size="10" font-weight="600" fill="#FBBF24">pipeline 03 · robotics &amp; hardware</text>
+  <text x="366" y="279" class="sans" font-size="14" font-weight="700" fill="#F8FAFC">Visual Blocks &amp; Edge Devices</text>
+  <text x="366" y="298" class="sans" font-size="11" fill="#94A3B8">Telesk Studio · Microcontrollers · VR &amp; IoT</text>
+  <circle cx="348" cy="276" r="4.5" fill="#0B0D13" stroke="#FFB800" stroke-width="2.5"/>
+  <circle cx="606" cy="276" r="4.5" fill="#FFB800"/>
+
+  <!-- RIGHT OUTPUT NODE: Verified Impact -->
+  <rect x="668" y="92" width="224" height="150" rx="12" fill="url(#nodeSurface)" stroke="#1E3A34" stroke-width="1.5"/>
+  <rect x="668" y="92" width="5" height="150" rx="2.5" fill="#10B981"/>
+  <text x="686" y="115" class="mono" font-size="10" font-weight="700" fill="#34D399">output · verified scale</text>
+  <text x="686" y="140" class="sans" font-size="19" font-weight="800" fill="#F8FAFC">In Production</text>
+  <text x="686" y="164" class="sans" font-size="13.5" font-weight="700" fill="#38BDF8">130,000+ Students</text>
+  <text x="686" y="185" class="sans" font-size="11.5" fill="#CBD5E1">14K+ Teachers · 1,200+ Schools</text>
+  <text x="686" y="205" class="sans" font-size="11.5" font-weight="600" fill="#FBBF24">UNESCO e-Learning Award</text>
+  <text x="686" y="225" class="mono" font-size="10.5" fill="#A7F3D0">92+ passing OSS suite tests</text>
+  <circle cx="668" cy="168" r="5" fill="#0B0D13" stroke="#10B981" stroke-width="2.5"/>
+  <circle cx="892" cy="168" r="5" fill="#10B981" class="out-pulse"/>
+  <circle cx="892" cy="168" r="4" fill="#10B981"/>
+
+  <!-- Telemetry Note under Output Node -->
+  <text x="674" y="268" class="note" font-size="12" fill="#94A3B8">runtime diagnostics:</text>
+  <text x="674" y="286" class="mono" font-size="10.5" fill="#34D399">200 OK · zero-DB hot path</text>
+  <text x="674" y="303" class="mono" font-size="10.5" fill="#C084FC">AES-256-GCM · Clean Arch</text>
+  <text x="674" y="320" class="mono" font-size="10.5" fill="#FBBF24">Ministry Grade-1 Accredited</text>
+</svg>

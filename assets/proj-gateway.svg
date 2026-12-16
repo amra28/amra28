@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 158" width="920" height="158" role="img" aria-label="Amara Gateway — Multi-tenant API Gateway and Developer Platform on ASP.NET Core 10 and Microsoft YARP 2.2">
+  <title>Amara Gateway — ASP.NET Core 10 + Microsoft YARP 2.2</title>
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .pkt  { stroke-dasharray: 5 15; animation: move 2.2s linear infinite; }
+      @keyframes move { to { stroke-dashoffset: -40; } }
+      @media (prefers-reduced-motion: reduce) { .pkt { animation: none; } }
+    </style>
+    <pattern id="g1" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="9" cy="9" r="0.9" fill="#1B2234"/>
+    </pattern>
+  </defs>
+
+  <rect x="2" y="2" width="916" height="154" rx="14" fill="#0D1018" stroke="#283148" stroke-width="1.4"/>
+  <rect x="3" y="3" width="914" height="152" rx="13" fill="url(#g1)"/>
+  <rect x="2" y="2" width="6" height="154" rx="3" fill="#A855F7"/>
+
+  <rect x="26" y="18" width="124" height="22" rx="11" fill="#1E1333" stroke="#A855F7" stroke-opacity="0.5"/>
+  <text x="38" y="33" class="mono" font-size="10" font-weight="700" fill="#D8B4FE">PUBLIC · GATEWAY</text>
+
+  <rect x="158" y="18" width="124" height="22" rx="11" fill="#0E221D" stroke="#10B981" stroke-opacity="0.45"/>
+  <text x="170" y="33" class="mono" font-size="10" font-weight="700" fill="#6EE7B7">34 TESTS PASSING</text>
+
+  <text x="458" y="33" class="mono" font-size="10.5" font-weight="700" fill="#C084FC">OPEN REPO ↗</text>
+
+  <text x="26" y="64" class="sans" font-size="19" font-weight="800" fill="#F8FAFC">Amara Gateway</text>
+  <text x="26" y="85" class="sans" font-size="12.2" font-weight="600" fill="#CBD5E1">Multi-Tenant API Gateway &amp; Control Plane · ASP.NET Core 10 + Microsoft YARP 2.2</text>
+  <text x="26" y="104" class="sans" font-size="11.2" fill="#94A3B8">Zero-DB hot path · Constant-time HMAC-SHA256 keys · Redis Lua limiters · Pub/Sub reload</text>
+
+  <g transform="translate(26, 119)">
+    <rect x="0" y="0" width="64" height="22" rx="6" fill="#161C2B" stroke="#2D374E"/><text x="10" y="15" class="mono" font-size="10" fill="#E2E8F0">.NET 10</text>
+    <rect x="70" y="0" width="68" height="22" rx="6" fill="#161C2B" stroke="#2D374E"/><text x="79" y="15" class="mono" font-size="10" fill="#38BDF8">YARP 2.2</text>
+    <rect x="144" y="0" width="84" height="22" rx="6" fill="#161C2B" stroke="#2D374E"/><text x="153" y="15" class="mono" font-size="10" fill="#F87171">Redis 7 Lua</text>
+    <rect x="234" y="0" width="92" height="22" rx="6" fill="#161C2B" stroke="#2D374E"/><text x="243" y="15" class="mono" font-size="10" fill="#93C5FD">PostgreSQL 17</text>
+    <rect x="332" y="0" width="68" height="22" rx="6" fill="#161C2B" stroke="#2D374E"/><text x="341" y="15" class="mono" font-size="10" fill="#67E8F9">React 18</text>
+    <rect x="406" y="0" width="96" height="22" rx="6" fill="#161C2B" stroke="#2D374E"/><text x="415" y="15" class="mono" font-size="10" fill="#FCD34D">k6 · SSRF Guard</text>
+  </g>
+
+  <!-- Right Architecture Mini-Canvas -->
+  <rect x="564" y="16" width="336" height="126" rx="10" fill="#090B10" stroke="#1E2638"/>
+  <text x="578" y="33" class="mono" font-size="9.5" fill="#64748B">hot-path topology · zero-downtime reload</text>
+
+  <path d="M 638 66 L 678 66" stroke="#4C3575" stroke-width="2"/>
+  <path d="M 638 66 L 678 66" stroke="#C084FC" stroke-width="2" class="pkt"/>
+  <path d="M 792 66 L 826 66" stroke="#134E4A" stroke-width="2"/>
+  <path d="M 792 66 L 826 66" stroke="#10B981" stroke-width="2" class="pkt"/>
+  <path d="M 735 104 L 735 86" stroke="#7F1D1D" stroke-width="1.8" stroke-dasharray="3 3"/>
+
+  <rect x="578" y="50" width="60" height="32" rx="6" fill="#141926" stroke="#334155"/>
+  <text x="590" y="69" class="mono" font-size="9.5" fill="#E2E8F0">Client</text>
+
+  <rect x="678" y="46" width="114" height="40" rx="7" fill="#1B1330" stroke="#A855F7"/>
+  <text x="690" y="63" class="mono" font-size="9.5" font-weight="700" fill="#E9D5FF">YARP Runtime</text>
+  <text x="690" y="77" class="mono" font-size="8.5" fill="#C084FC">HMAC · RateLimit</text>
+
+  <rect x="826" y="50" width="60" height="32" rx="6" fill="#0F241F" stroke="#10B981"/>
+  <text x="835" y="69" class="mono" font-size="9" fill="#6EE7B7">Upstream</text>
+
+  <rect x="634" y="104" width="204" height="26" rx="6" fill="#1C1216" stroke="#EF4444" stroke-opacity="0.6"/>
+  <text x="646" y="120" class="mono" font-size="9" fill="#FCA5A5">Redis Pub/Sub + Atomic Lua Scripts</text>
+</svg>

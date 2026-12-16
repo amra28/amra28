@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 166 40" width="166" height="40" role="img" aria-label="Amara OSS Suite">
+  <title>Explore Amara Open-Source Systems</title>
+  <rect x="1" y="1" width="164" height="38" rx="19" fill="#111520" stroke="#263046" stroke-width="1.2"/>
+  <path d="M 24 15 L 19 20 L 24 25 M 30 15 L 35 20 L 30 25" fill="none" stroke="#A855F7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="45" y="24.5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13" font-weight="600" fill="#F1F5F9">Amara Suite</text>
+</svg>

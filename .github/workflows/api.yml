@@ -1,0 +1,72 @@
+name: Interactive Profile API & Live Guestbook
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: profile-output-branch
+  cancel-in-progress: false
+
+jobs:
+  handle-api-request:
+    runs-on: ubuntu-latest
+    if: >-
+      startsWith( github.event.issue.title, 'GET /amir/' ) ||
+      startsWith( github.event.issue.title, 'POST /amir/' ) ||
+      startsWith( github.event.issue.title, 'get /amir/' ) ||
+      startsWith( github.event.issue.title, 'post /amir/' )
+    steps:
+      - name: Checkout main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Checkout or initialize output branch workspace
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          rm -rf output_dir
+          if git ls-remote --exit-code --heads origin output >/dev/null 2>&1; then
+            git fetch origin output
+            git worktree add -f output_dir origin/output
+            cd output_dir && git checkout -B output
+          else
+            mkdir -p output_dir
+            cd output_dir
+            git init
+            git checkout --orphan output
+            git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+            cp ../assets/guestbook.svg ./guestbook.svg
+          fi
+
+      - name: Process API endpoint & update guestbook if applicable
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO_FULL_NAME: ${{ github.repository }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+          GUESTBOOK_JSON_PATH: output_dir/guestbook.json
+          GUESTBOOK_SVG_PATH: output_dir/guestbook.svg
+          GUESTBOOK_UPDATED_FLAG: output_dir/.guestbook_updated
+        run: |
+          python3 scripts/handle_api_issue.py
+
+      - name: Commit updated guestbook SVG to output branch
+        run: |
+          if [ -f output_dir/.guestbook_updated ]; then
+            rm -f output_dir/.guestbook_updated
+            cd output_dir
+            git add guestbook.svg guestbook.json
+            if ! git diff --cached --quiet; then
+              git commit -m "feat(guestbook): add visitor entry"
+              git push -u origin output
+            fi
+          fi

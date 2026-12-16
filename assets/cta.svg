@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 126" width="920" height="126" role="img" aria-label="Let's talk — Open to Backend/.NET, AR/XR and Tech-Lead roles in Iran or Remote. Email: amirdeveloper1383@gmail.com">
+  <title>Let's Build Together — amirdeveloper1383@gmail.com</title>
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .note { font-family: 'Segoe Print', 'Bradley Hand', Georgia, serif; font-style: italic; }
+      .flow { stroke-dasharray: 6 16; animation: mv 2.2s linear infinite; }
+      @keyframes mv { to { stroke-dashoffset: -44; } }
+      @media (prefers-reduced-motion: reduce) { .flow { animation: none; } }
+    </style>
+    <linearGradient id="ctaAmber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD000"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <pattern id="ctaGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#1C2335"/>
+    </pattern>
+  </defs>
+
+  <rect x="2" y="2" width="916" height="122" rx="16" fill="#0B0D13" stroke="#1E2638" stroke-width="1.5"/>
+  <rect x="3" y="3" width="914" height="120" rx="15" fill="url(#ctaGrid)"/>
+
+  <!-- Left Trigger: Visitor -->
+  <rect x="28" y="31" width="218" height="64" rx="11" fill="#131826" stroke="#2D3852" stroke-width="1.3"/>
+  <text x="46" y="53" class="mono" font-size="9.5" fill="#38BDF8">caller · hiring team / peer</text>
+  <text x="46" y="76" class="sans" font-size="15" font-weight="700" fill="#F8FAFC">You, reading this</text>
+  <circle cx="246" cy="63" r="5" fill="#0B0D13" stroke="#38BDF8" stroke-width="2.5"/>
+
+  <!-- Animated Wire -->
+  <path d="M 246 63 L 328 63" stroke="#475569" stroke-width="2"/>
+  <path d="M 246 63 L 328 63" stroke="#FFD000" stroke-width="2.2" class="flow"/>
+  <text x="255" y="51" class="note" font-size="11.5" fill="#94A3B8">1 click →</text>
+
+  <!-- Right Golden CTA Card -->
+  <rect x="328" y="21" width="564" height="84" rx="13" fill="url(#ctaAmber)"/>
+  <circle cx="328" cy="63" r="5" fill="#0B0D13" stroke="#FFD000" stroke-width="2.5"/>
+  <text x="352" y="45" class="mono" font-size="10" font-weight="700" fill="#451A03">DIRECT HANDSHAKE · IRAN &amp; REMOTE · FULL-TIME / CONTRACT</text>
+  <text x="352" y="71" class="sans" font-size="20" font-weight="800" fill="#090B10">Let&apos;s build together · amirdeveloper1383@gmail.com</text>
+  <text x="352" y="91" class="sans" font-size="11.5" font-weight="600" fill="#292524">Seeking impactful roles in .NET / Distributed Backend, Unity AR/XR &amp; Technical Leadership</text>
+</svg>

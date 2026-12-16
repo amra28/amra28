@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 356" width="920" height="356" role="img" aria-label="Production Experience — CTO at Anatomyar (130K+ students, 1,200+ schools, UNESCO Award) and Senior Software Engineer at Hummin Robotic Co (Telesk Studio)">
+  <title>Production Leadership &amp; Work Experience</title>
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .note { font-family: 'Segoe Print', 'Bradley Hand', Georgia, serif; font-style: italic; }
+      .flow { stroke-dasharray: 6 16; animation: mv 2.5s linear infinite; }
+      @keyframes mv { to { stroke-dashoffset: -44; } }
+      @media (prefers-reduced-motion: reduce) { .flow { animation: none; } }
+    </style>
+    <pattern id="expGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#1C2335"/>
+    </pattern>
+  </defs>
+
+  <rect x="2" y="2" width="916" height="352" rx="16" fill="#0B0D13" stroke="#1E2638" stroke-width="1.5"/>
+  <rect x="3" y="3" width="914" height="350" rx="15" fill="url(#expGrid)"/>
+
+  <!-- Section Title -->
+  <text x="28" y="36" class="sans" font-size="20" font-weight="800" fill="#F8FAFC">Production Experience</text>
+  <text x="248" y="35" class="mono" font-size="11.5" fill="#64748B">two active engineering pipelines · 5+ years leading real-world products</text>
+
+  <!-- Left Origin Node + Connector Wires -->
+  <rect x="28" y="138" width="118" height="68" rx="10" fill="#151A28" stroke="#334155" stroke-width="1.3"/>
+  <text x="43" y="164" class="mono" font-size="9.5" fill="#94A3B8">lead engineer</text>
+  <text x="43" y="186" class="sans" font-size="15" font-weight="800" fill="#F8FAFC">Amirhosein</text>
+  <circle cx="146" cy="172" r="5" fill="#0B0D13" stroke="#FFD000" stroke-width="2.5"/>
+
+  <path d="M 146 172 C 178 172, 174 118, 206 118" fill="none" stroke="#155E75" stroke-width="2"/>
+  <path d="M 146 172 C 178 172, 174 118, 206 118" fill="none" stroke="#00E5FF" stroke-width="2" class="flow"/>
+  <path d="M 146 172 C 178 172, 174 248, 206 248" fill="none" stroke="#784E0D" stroke-width="2"/>
+  <path d="M 146 172 C 178 172, 174 248, 206 248" fill="none" stroke="#FFD000" stroke-width="2" class="flow"/>
+
+  <!-- WORKFLOW 1: ANATOMYAR (CTO & Lead Developer) -->
+  <rect x="206" y="54" width="686" height="136" rx="12" fill="#111521" stroke="#25314A" stroke-width="1.3"/>
+  <rect x="206" y="54" width="5" height="136" rx="2.5" fill="#00E5FF"/>
+  <circle cx="206" cy="118" r="4.5" fill="#00E5FF"/>
+
+  <text x="226" y="76" class="mono" font-size="10" font-weight="700" fill="#38BDF8">workflow 01 · anatomyar edtech · nov 2021 – present (5+ yrs · tehran, hybrid)</text>
+  <text x="226" y="99" class="sans" font-size="17" font-weight="800" fill="#F8FAFC">CTO &amp; Lead Developer · Anatomyar</text>
+
+  <!-- Right-side Metric Pills inside Anatomyar Card -->
+  <g transform="translate(556, 66)">
+    <rect x="0" y="0" width="74" height="40" rx="8" fill="#0B1922" stroke="#00E5FF" stroke-opacity="0.4"/>
+    <text x="11" y="18" class="sans" font-size="13.5" font-weight="800" fill="#38BDF8">130K+</text>
+    <text x="11" y="32" class="mono" font-size="9" fill="#94A3B8">students</text>
+
+    <rect x="80" y="0" width="68" height="40" rx="8" fill="#0B1922" stroke="#00E5FF" stroke-opacity="0.4"/>
+    <text x="11" y="18" transform="translate(80,0)" class="sans" font-size="13.5" font-weight="800" fill="#38BDF8">14K+</text>
+    <text x="11" y="32" transform="translate(80,0)" class="mono" font-size="9" fill="#94A3B8">teachers</text>
+
+    <rect x="154" y="0" width="74" height="40" rx="8" fill="#0B1922" stroke="#00E5FF" stroke-opacity="0.4"/>
+    <text x="10" y="18" transform="translate(154,0)" class="sans" font-size="13.5" font-weight="800" fill="#38BDF8">1,200+</text>
+    <text x="10" y="32" transform="translate(154,0)" class="mono" font-size="9" fill="#94A3B8">schools</text>
+
+    <rect x="234" y="0" width="84" height="40" rx="8" fill="#211907" stroke="#FFD000" stroke-opacity="0.55"/>
+    <text x="10" y="18" transform="translate(234,0)" class="sans" font-size="12.5" font-weight="800" fill="#FFD000">UNESCO</text>
+    <text x="10" y="32" transform="translate(234,0)" class="mono" font-size="9" fill="#FDE68A">award 2025</text>
+  </g>
+
+  <text x="226" y="124" class="sans" font-size="11.5" fill="#CBD5E1">• Led prototype-to-launch of Iran's nationwide AR/AI learning platform; earned Ministry of Education Grade-1 accreditation</text>
+  <text x="226" y="144" class="sans" font-size="11.5" fill="#CBD5E1">• Engineered Unity &amp; C# mobile/XR apps (Vuforia, AR Foundation → custom AI &amp; Computer Vision AR engine)</text>
+  <text x="226" y="164" class="sans" font-size="11.5" fill="#94A3B8">• Shipped 5 offline Android/iOS editions (VR headsets, smart boards, smart T-shirt) + ASP.NET Core &amp; SQL Server backend</text>
+
+  <!-- WORKFLOW 2: HUMMIN ROBOTIC CO (Telesk Studio) -->
+  <rect x="206" y="202" width="686" height="92" rx="12" fill="#111521" stroke="#25314A" stroke-width="1.3"/>
+  <rect x="206" y="202" width="5" height="92" rx="2.5" fill="#FFB800"/>
+  <circle cx="206" cy="248" r="4.5" fill="#FFB800"/>
+
+  <text x="226" y="223" class="mono" font-size="10" font-weight="700" fill="#FBBF24">workflow 02 · hummin robotic co · jul 2026 – present (part-time · remote)</text>
+  <rect x="742" y="210" width="134" height="22" rx="11" fill="#241B08" stroke="#F59E0B" stroke-opacity="0.5"/>
+  <text x="755" y="225" class="mono" font-size="9.5" font-weight="700" fill="#FDE68A">ROBOTICS · EDTECH</text>
+
+  <text x="226" y="246" class="sans" font-size="16.5" font-weight="800" fill="#F8FAFC">Senior Software Engineer · Telesk Studio</text>
+  <text x="226" y="268" class="sans" font-size="11.5" fill="#CBD5E1">• Extending Scratch's open-source visual programming engine to program microcontroller boards &amp; hardware sensors with blocks</text>
+  <text x="226" y="284" class="note" font-size="11.5" fill="#FBBF24">bridging visual code blocks directly to real hardware pins &amp; classroom robotics.</text>
+
+  <!-- Bottom Strip: Additional Roles & Education -->
+  <rect x="28" y="308" width="276" height="32" rx="8" fill="#111521" stroke="#222B40"/>
+  <text x="40" y="328" class="mono" font-size="10.2" fill="#CBD5E1"><tspan fill="#10B981" font-weight="700">AvayeSahand</tspan> · Tech Inspector (2023–Now)</text>
+
+  <rect x="314" y="308" width="266" height="32" rx="8" fill="#111521" stroke="#222B40"/>
+  <text x="326" y="328" class="mono" font-size="10.2" fill="#CBD5E1"><tspan fill="#A855F7" font-weight="700">Aizheimer</tspan> · Web Designer (2021–Now)</text>
+
+  <rect x="590" y="308" width="302" height="32" rx="8" fill="#111521" stroke="#222B40"/>
+  <text x="602" y="328" class="mono" font-size="10.2" fill="#CBD5E1"><tspan fill="#38BDF8" font-weight="700">Urmia University</tspan> · B.Sc. Computer Eng.</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 152" width="920" height="152" role="img" aria-label="Interactive Personal API — Click an endpoint below to trigger a real GitHub Actions bot response">
+  <title>Try the Live Personal API — Powered by GitHub Issues &amp; Actions</title>
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .note { font-family: 'Segoe Print', 'Bradley Hand', Georgia, serif; font-style: italic; }
+      .blink { animation: pulse 2s ease-in-out infinite; }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @media (prefers-reduced-motion: reduce) { .blink { animation: none; } }
+    </style>
+    <pattern id="apiGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#1C2335"/>
+    </pattern>
+  </defs>
+
+  <rect x="2" y="2" width="916" height="148" rx="16" fill="#0B0D13" stroke="#1E2638" stroke-width="1.5"/>
+  <rect x="3" y="3" width="914" height="146" rx="15" fill="url(#apiGrid)"/>
+
+  <circle cx="32" cy="33" r="5" fill="#10B981" class="blink"/>
+  <text x="48" y="38" class="sans" font-size="20" font-weight="800" fill="#F8FAFC">Try the Live API</text>
+  <text x="220" y="37" class="mono" font-size="11.5" fill="#64748B">interactive github-actions runtime · inspired by Amara Gateway</text>
+
+  <rect x="708" y="20" width="186" height="26" rx="13" fill="#1A132B" stroke="#A855F7" stroke-opacity="0.5"/>
+  <text x="723" y="37" class="mono" font-size="10.5" font-weight="700" fill="#D8B4FE">rate-limit: 5 req / day</text>
+
+  <rect x="26" y="56" width="868" height="74" rx="11" fill="#111521" stroke="#252F45"/>
+  <text x="44" y="81" class="sans" font-size="13" font-weight="600" fill="#E2E8F0">Click any endpoint button below and press &quot;Submit new issue&quot; on GitHub.</text>
+  <text x="44" y="102" class="sans" font-size="11.8" fill="#94A3B8">Within seconds, the workflow bot replies with a live JSON payload (including X-Correlation-ID &amp; rate-limit headers) and closes the issue.</text>
+  <text x="44" y="120" class="note" font-size="12" fill="#FBBF24">tip: POST /amir/guestbook also writes your message &amp; @username directly onto the live SVG guestbook card below!</text>
+</svg>

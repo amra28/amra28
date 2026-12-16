@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Amirhosein Rabei Monogram Avatar">
+  <title>Amirhosein Rabei — Node Architecture Avatar</title>
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#172036"/>
+      <stop offset="100%" stop-color="#090B10"/>
+    </radialGradient>
+    <linearGradient id="amberLine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD000"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="cyanLine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#3B82F6"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.2" fill="#232D42"/>
+    </pattern>
+  </defs>
+
+  <circle cx="200" cy="200" r="196" fill="url(#bgGlow)" stroke="#232D42" stroke-width="4"/>
+  <circle cx="200" cy="200" r="188" fill="url(#grid)" opacity="0.75"/>
+
+  <!-- Subtle AR spatial frame corners -->
+  <path d="M 88 108 L 88 88 L 108 88 M 292 88 L 312 88 L 312 108 M 88 292 L 88 312 L 108 312 M 292 312 L 312 312 L 312 292"
+        fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Stylized 'A' + 'R' connected workflow graph -->
+  <!-- Left 'A' structure in Golden Amber -->
+  <path d="M 106 284 L 158 118 L 210 284" fill="none" stroke="url(#amberLine)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 126 226 L 230 226" fill="none" stroke="url(#amberLine)" stroke-width="16" stroke-linecap="round"/>
+
+  <!-- Right 'R' loop & leg branching as workflow curves in Cyber Cyan & Violet -->
+  <path d="M 210 118 L 266 118 C 304 118 304 196 266 196 L 210 196" fill="none" stroke="url(#cyanLine)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 244 196 C 266 196 278 242 302 284" fill="none" stroke="#A855F7" stroke-width="18" stroke-linecap="round"/>
+  <path d="M 210 118 L 210 284" fill="none" stroke="url(#cyanLine)" stroke-width="18" stroke-linecap="round"/>
+
+  <!-- Node Connection Ports -->
+  <circle cx="158" cy="118" r="12" fill="#090B10" stroke="#FFD000" stroke-width="6"/>
+  <circle cx="106" cy="284" r="11" fill="#FFD000"/>
+  <circle cx="210" cy="196" r="11" fill="#090B10" stroke="#00E5FF" stroke-width="6"/>
+  <circle cx="302" cy="284" r="12" fill="#A855F7"/>
+  <circle cx="288" cy="156" r="9" fill="#10B981"/>
+</svg>

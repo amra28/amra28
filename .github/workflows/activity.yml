@@ -1,0 +1,99 @@
+name: Sync Profile & Update Activity LED
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-output-branch
+  cancel-in-progress: false
+
+jobs:
+  update-led:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Generate live 12-month LED contribution SVG
+        env:
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: |
+          python3 scripts/generate_activity_svg.py /tmp/activity-led.svg
+
+      - name: Publish live SVGs to dedicated output branch
+        env:
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          rm -rf /tmp/out_work
+          cp assets/guestbook.svg /tmp/fallback-guestbook.svg
+
+          if git ls-remote --exit-code --heads origin output >/dev/null 2>&1; then
+            git fetch origin output
+            git worktree add -f /tmp/out_work origin/output
+            cd /tmp/out_work
+            git checkout -B output
+          else
+            mkdir -p /tmp/out_work
+            cd /tmp/out_work
+            git init
+            git checkout --orphan output
+            git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          fi
+
+          cp /tmp/activity-led.svg /tmp/out_work/activity-led.svg
+          if [ ! -f /tmp/out_work/guestbook.svg ]; then
+            cp /tmp/fallback-guestbook.svg /tmp/out_work/guestbook.svg
+          fi
+
+          git add activity-led.svg guestbook.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(telemetry): refresh activity LED matrix"
+            git push -u origin output
+          fi
+
+      - name: Auto-configure README owner links on first push
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        env:
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          python3 - <<'PY'
+          import os
+          owner = os.environ["OWNER"]
+          with open("README.md", "r", encoding="utf-8") as f:
+              original = f.read()
+          updated = original.replace("__GITHUB_USERNAME__", owner)
+          updated = updated.replace(
+              'src="./assets/activity-led.svg"',
+              f'src="https://github.com/{owner}/{owner}/raw/output/activity-led.svg"'
+          )
+          updated = updated.replace(
+              'src="./assets/guestbook.svg"',
+              f'src="https://github.com/{owner}/{owner}/raw/output/guestbook.svg"'
+          )
+          if updated != original:
+              with open("README.md", "w", encoding="utf-8") as f:
+                  f.write(updated)
+              print("Updated README.md with live owner links.")
+          PY
+
+          if ! git diff --quiet README.md; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "chore(setup): bind owner links and output branch streams [skip ci]"
+            git push origin main
+          fi

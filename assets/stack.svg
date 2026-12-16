@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 272" width="920" height="272" role="img" aria-label="Technical Stack — C#, .NET 10, ASP.NET Core, YARP, Clean Architecture, SQL Server, PostgreSQL, Redis, Unity, AR Foundation, Vuforia, Computer Vision, ML.NET, React, TypeScript, Docker">
+  <title>Full-Spectrum Engineering Stack</title>
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    </style>
+    <pattern id="stGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#1C2335"/>
+    </pattern>
+  </defs>
+
+  <rect x="2" y="2" width="916" height="268" rx="16" fill="#0B0D13" stroke="#1E2638" stroke-width="1.5"/>
+  <rect x="3" y="3" width="914" height="266" rx="15" fill="url(#stGrid)"/>
+
+  <text x="28" y="35" class="sans" font-size="20" font-weight="800" fill="#F8FAFC">Engineering Stack</text>
+  <text x="215" y="34" class="mono" font-size="11.5" fill="#64748B">core enterprise backend + spatial computing + production data &amp; tooling</text>
+
+  <!-- LANE 1: Backend & Architecture -->
+  <rect x="26" y="52" width="868" height="62" rx="11" fill="#111521" stroke="#252F45"/>
+  <rect x="26" y="52" width="5" height="62" rx="2.5" fill="#A855F7"/>
+  <text x="44" y="73" class="mono" font-size="10.5" font-weight="700" fill="#C084FC">01 · BACKEND &amp; ARCHITECTURE</text>
+  <g transform="translate(44, 82)">
+    <rect x="0" y="0" width="44" height="23" rx="6" fill="#1B1430" stroke="#A855F7" stroke-opacity="0.55"/><text x="12" y="15.5" class="mono" font-size="10.5" font-weight="700" fill="#F3E8FF">C#</text>
+    <rect x="52" y="0" width="72" height="23" rx="6" fill="#1B1430" stroke="#A855F7" stroke-opacity="0.55"/><text x="64" y="15.5" class="mono" font-size="10.5" font-weight="700" fill="#F3E8FF">.NET 10</text>
+    <rect x="132" y="0" width="104" height="23" rx="6" fill="#1B1430" stroke="#A855F7" stroke-opacity="0.55"/><text x="143" y="15.5" class="mono" font-size="10.5" font-weight="700" fill="#F3E8FF">ASP.NET Core</text>
+    <rect x="244" y="0" width="86" height="23" rx="6" fill="#161C2C" stroke="#334155"/><text x="255" y="15.5" class="mono" font-size="10.5" fill="#E2E8F0">YARP Proxy</text>
+    <rect x="338" y="0" width="124" height="23" rx="6" fill="#161C2C" stroke="#334155"/><text x="349" y="15.5" class="mono" font-size="10.5" fill="#E2E8F0">Clean Architecture</text>
+    <rect x="470" y="0" width="96" height="23" rx="6" fill="#161C2C" stroke="#334155"/><text x="481" y="15.5" class="mono" font-size="10.5" fill="#E2E8F0">SOLID &amp; OOP</text>
+    <rect x="574" y="0" width="114" height="23" rx="6" fill="#161C2C" stroke="#334155"/><text x="585" y="15.5" class="mono" font-size="10.5" fill="#E2E8F0">EF Core · Dapper</text>
+    <rect x="696" y="0" width="136" height="23" rx="6" fill="#161C2C" stroke="#334155"/><text x="706" y="15.5" class="mono" font-size="10.5" fill="#94A3B8">Razor · WinForms</text>
+  </g>
+
+  <!-- LANE 2: Spatial AR / XR, Vision & Robotics -->
+  <rect x="26" y="124" width="868" height="62" rx="11" fill="#111521" stroke="#252F45"/>
+  <rect x="26" y="124" width="5" height="62" rx="2.5" fill="#00E5FF"/>
+  <text x="44" y="145" class="mono" font-size="10.5" font-weight="700" fill="#38BDF8">02 · SPATIAL AR / XR, VISION &amp; ROBOTICS</text>
+  <g transform="translate(44, 154)">
+    <rect x="0" y="0" width="92" height="23" rx="6" fill="#0D222E" stroke="#00E5FF" stroke-opacity="0.55"/><text x="11" y="15.5" class="mono" font-size="10.5" font-weight="700" fill="#E0F2FE">Unity 3D/2D</text>
+    <rect x="100" y="0" width="108" height="23" rx="6" fill="#0D222E" stroke="#00E5FF" stroke-opacity="0.55"/><text x="111" y="15.5" class="mono" font-size="10.5" font-weight="700" fill="#E0F2FE">AR Foundation</text>
+    <rect x="216" y="0" width="72" height="23" rx="6" fill="#0D222E" stroke="#00E5FF" stroke-opacity="0.55"/><text x="227" y="15.5" class="mono" font-size="10.5" font-weight="700" fill="#E0F2FE">Vuforia</text>
+    <rect x="296" y="0" width="122" height="23" rx="6" fill="#161C2C" stroke="#334155"/><text x="307" y="15.5" class="mono" font-size="10.5" fill="#E2E8F0">Computer Vision</text>
+    <rect x="426" y="0" width="68" height="23" rx="6" fill="#161C2C" stroke="#334155"/><text x="437" y="15.5" class="mono" font-size="10.5" fill="#E2E8F0">ML.NET</text>
+    <rect x="502" y="0" width="136" height="23" rx="6" fill="#161C2C" stroke="#334155"/><text x="513" y="15.5" class="mono" font-size="10.5" fill="#E2E8F0">VR &amp; Smart Boards</text>
+    <rect x="646" y="0" width="186" height="23" rx="6" fill="#161C2C" stroke="#334155"/><text x="657" y="15.5" class="mono" font-size="10.5" fill="#FDE68A">Scratch Engine · Robotics</text>
+  </g>
+
+  <!-- LANE 3: Data, Security, Frontend & DevOps -->
+  <rect x="26" y="196" width="868" height="62" rx="11" fill="#111521" stroke="#252F45"/>
+  <rect x="26" y="196" width="5" height="62" rx="2.5" fill="#10B981"/>
+  <text x="44" y="217" class="mono" font-size="10.5" font-weight="700" fill="#34D399">03 · DATA, SECURITY, WEB &amp; OBSERVABILITY</text>
+  <g transform="translate(44, 226)">
+    <rect x="0" y="0" width="90" height="23" rx="6" fill="#0E231E" stroke="#10B981" stroke-opacity="0.55"/><text x="11" y="15.5" class="mono" font-size="10.5" font-weight="700" fill="#D1FAE5">SQL Server</text>
+    <rect x="98" y="0" width="94" height="23" rx="6" fill="#0E231E" stroke="#10B981" stroke-opacity="0.55"/><text x="109" y="15.5" class="mono" font-size="10.5" font-weight="700" fill="#D1FAE5">PostgreSQL</text>
+    <rect x="200" y="0" width="114" height="23" rx="6" fill="#0E231E" stroke="#10B981" stroke-opacity="0.55"/><text x="211" y="15.5" class="mono" font-size="10.5" font-weight="700" fill="#D1FAE5">Redis Lua/PubSub</text>
+    <rect x="322" y="0" width="136" height="23" rx="6" fill="#161C2C" stroke="#334155"/><text x="333" y="15.5" class="mono" font-size="10.5" fill="#E2E8F0">AES-256 · HMAC · JWT</text>
+    <rect x="466" y="0" width="108" height="23" rx="6" fill="#161C2C" stroke="#334155"/><text x="477" y="15.5" class="mono" font-size="10.5" fill="#E2E8F0">OpenTelemetry</text>
+    <rect x="582" y="0" width="122" height="23" rx="6" fill="#161C2C" stroke="#334155"/><text x="593" y="15.5" class="mono" font-size="10.5" fill="#E2E8F0">React 18 · TS 5</text>
+    <rect x="712" y="0" width="120" height="23" rx="6" fill="#161C2C" stroke="#334155"/><text x="723" y="15.5" class="mono" font-size="10.5" fill="#94A3B8">Docker · CI · k6</text>
+  </g>
+</svg>

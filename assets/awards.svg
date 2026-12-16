@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 212" width="920" height="212" role="img" aria-label="Honors and Awards — UNESCO Outstanding Achievement Award 2025, Bu-Ali Sina National Festival 2024, Sharif University Superior Technology Award 2024, Sheikh-ol-Raees 1st Place 2023">
+  <title>Honors &amp; National Recognition</title>
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    </style>
+    <pattern id="awGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#1C2335"/>
+    </pattern>
+  </defs>
+
+  <rect x="2" y="2" width="916" height="208" rx="16" fill="#0B0D13" stroke="#1E2638" stroke-width="1.5"/>
+  <rect x="3" y="3" width="914" height="206" rx="15" fill="url(#awGrid)"/>
+
+  <text x="28" y="35" class="sans" font-size="20" font-weight="800" fill="#F8FAFC">Honors &amp; National Recognition</text>
+  <text x="336" y="34" class="mono" font-size="11.5" fill="#64748B">awarded for AI + Augmented Reality educational innovation</text>
+
+  <!-- Award 1: UNESCO -->
+  <rect x="26" y="52" width="426" height="66" rx="11" fill="#16140C" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.2"/>
+  <text x="44" y="73" class="mono" font-size="10" font-weight="700" fill="#FFD000">FEB 2025 · UNESCO CHAIR</text>
+  <text x="44" y="93" class="sans" font-size="14" font-weight="800" fill="#FEF3C7">Outstanding Achievement Award — 2nd e-Learning Prize</text>
+  <text x="44" y="109" class="sans" font-size="11" fill="#D6D3D1">Awarded to Anatomyar for merging AI &amp; Augmented Reality in schools</text>
+
+  <!-- Award 2: Bu-Ali Sina -->
+  <rect x="468" y="52" width="426" height="66" rx="11" fill="#111521" stroke="#28324A" stroke-width="1.2"/>
+  <text x="486" y="73" class="mono" font-size="10" font-weight="700" fill="#38BDF8">NOV 2024 · BU-ALI SINA NATIONAL FESTIVAL</text>
+  <text x="486" y="93" class="sans" font-size="14" font-weight="800" fill="#F8FAFC">2nd Place + Innovation Center Special Award</text>
+  <text x="486" y="109" class="sans" font-size="11" fill="#94A3B8">1st National Festival of Ideas &amp; Inventions · AR for Scientific Concepts</text>
+
+  <!-- Award 3: Sharif & Mes Sarcheshmeh -->
+  <rect x="26" y="128" width="426" height="66" rx="11" fill="#111521" stroke="#28324A" stroke-width="1.2"/>
+  <text x="44" y="149" class="mono" font-size="10" font-weight="700" fill="#C084FC">APR 2024 · SHARIF UNIV. OF TECH &amp; MES SARCHESHMEH</text>
+  <text x="44" y="169" class="sans" font-size="14" font-weight="800" fill="#F8FAFC">Superior Technology Award</text>
+  <text x="44" y="185" class="sans" font-size="11" fill="#94A3B8">New Educational Technologies National Event</text>
+
+  <!-- Award 4: Sheikh-ol-Raees -->
+  <rect x="468" y="128" width="426" height="66" rx="11" fill="#111521" stroke="#28324A" stroke-width="1.2"/>
+  <text x="486" y="149" class="mono" font-size="10" font-weight="700" fill="#34D399">NOV 2023 · NATIONAL CONGRESS &amp; FESTIVAL</text>
+  <text x="486" y="169" class="sans" font-size="14" font-weight="800" fill="#F8FAFC">1st Place Winner</text>
+  <text x="486" y="185" class="sans" font-size="11" fill="#94A3B8">Sheikh-ol-Raees National Congress &amp; Innovation Festival</text>
+</svg>

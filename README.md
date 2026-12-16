@@ -32,7 +32,7 @@
 
 <img src="./assets/awards.svg" width="100%" alt="Honors & Awards — UNESCO Outstanding Achievement Award (Feb 2025), Bu-Ali Sina 2nd Place & Innovation Special Award (Nov 2024), Sharif University & Mes Sarcheshmeh Superior Technology Award (Apr 2024), Sheikh-ol-Raees 1st Place (Nov 2023)" />
 
-<img src="./assets/activity-led.svg" width="100%" alt="12-month GitHub Contribution LED Matrix & Weekly Velocity Sparkline" />
+<img src="https://github.com/amra28/amra28/raw/output/activity-led.svg" width="100%" alt="12-month GitHub Contribution LED Matrix & Weekly Velocity Sparkline" />
 
 <img src="./assets/try-api.svg" width="100%" alt="Try the Live Personal API — Click an endpoint below and submit the pre-filled issue to get an automated JSON response" />
 
@@ -43,7 +43,7 @@
   <a href="https://github.com/amra28/amra28/issues/new?title=POST+%2Famir%2Fwall&body=Write+a+short+one-line+hello+below+and+press+%22Submit+new+issue%22+to+appear+on+the+live+README+guestbook!%0A%0AGreat+architecture+and+projects!"><img src="./assets/btn-post-guestbook.svg" width="24%" alt="POST /amir/wall" /></a>
 </p>
 
-<img src="./assets/guestbook.svg" width="100%" alt="Live Visitor Guestbook Wall — Automatically updated via GitHub Actions" />
+<img src="https://github.com/amra28/amra28/raw/output/guestbook.svg" width="100%" alt="Live Visitor Guestbook Wall — Automatically updated via GitHub Actions" />
 
 <a href="mailto:amirdeveloper1383@gmail.com">
   <img src="./assets/cta.svg" width="100%" alt="Let's build together — amirdeveloper1383@gmail.com" />

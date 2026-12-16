@@ -72,7 +72,7 @@
   <rect x="742" y="210" width="134" height="22" rx="11" fill="#241B08" stroke="#F59E0B" stroke-opacity="0.5"/>
   <text x="755" y="225" class="mono" font-size="9.5" font-weight="700" fill="#FDE68A">ROBOTICS · EDTECH</text>
 
-  <text x="226" y="246" class="sans" font-size="16.5" font-weight="800" fill="#F8FAFC">Senior Software Engineer · Telesk Studio</text>
+  <text x="226" y="246" class="sans" font-size="16.5" font-weight="800" fill="#F8FAFC">Co-Founder · Telesk Studio</text>
   <text x="226" y="268" class="sans" font-size="11.5" fill="#CBD5E1">• Extending Scratch's open-source visual programming engine to program microcontroller boards &amp; hardware sensors with blocks</text>
   <text x="226" y="284" class="note" font-size="11.5" fill="#FBBF24">bridging visual code blocks directly to real hardware pins &amp; classroom robotics.</text>
 

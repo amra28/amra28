@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 174" width="920" height="174" role="img" aria-label="Live Visitor Guestbook — Updated automatically via GitHub Actions when visitors call POST /amir/wall">
+  <title>Live Visitor Guestbook Wall</title>
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    </style>
+    <pattern id="gbGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#1C2335"/>
+    </pattern>
+  </defs>
+
+  <rect x="2" y="2" width="916" height="170" rx="16" fill="#0B0D13" stroke="#1E2638" stroke-width="1.5"/>
+  <rect x="3" y="3" width="914" height="168" rx="15" fill="url(#gbGrid)"/>
+
+  <text x="28" y="34" class="sans" font-size="18" font-weight="800" fill="#F8FAFC">Live Visitor Wall</text>
+  <text x="192" y="33" class="mono" font-size="11" fill="#64748B">stream · guestbook.json · auto-rendered on every POST /amir/wall</text>
+  <rect x="748" y="16" width="146" height="24" rx="12" fill="#0E221D" stroke="#10B981" stroke-opacity="0.45"/>
+  <circle cx="764" cy="28" r="3.5" fill="#10B981"/>
+  <text x="775" y="32" class="mono" font-size="10" font-weight="700" fill="#6EE7B7">ACTION READY</text>
+
+  <!-- Entry 1 -->
+  <rect x="26" y="48" width="868" height="34" rx="8" fill="#111521" stroke="#232D42"/>
+  <text x="42" y="69" class="mono" font-size="11" font-weight="700" fill="#34D399">@amara-bot</text>
+  <text x="150" y="69" class="sans" font-size="11.5" fill="#E2E8F0">Guestbook stream online — click &quot;POST /amir/wall&quot; above to add your @username &amp; note here!</text>
+  <text x="812" y="69" class="mono" font-size="10" fill="#64748B">201 Created</text>
+
+  <!-- Entry 2 -->
+  <rect x="26" y="88" width="868" height="34" rx="8" fill="#111521" stroke="#232D42"/>
+  <text x="42" y="109" class="mono" font-size="11" font-weight="700" fill="#38BDF8">@telemetry</text>
+  <text x="150" y="109" class="sans" font-size="11.5" fill="#CBD5E1">Amara Gateway · DB Performance Analyzer · SaaS Billing Engine verified (92/92 tests green).</text>
+  <text x="812" y="109" class="mono" font-size="10" fill="#64748B">system-init</text>
+
+  <!-- Entry 3 -->
+  <rect x="26" y="128" width="868" height="32" rx="8" fill="#0E121B" stroke="#1D2537" stroke-dasharray="4 4"/>
+  <text x="42" y="148" class="mono" font-size="10.8" fill="#64748B">waiting for next visitor signature... (yours will appear right at the top in ~10 seconds)</text>
+</svg>

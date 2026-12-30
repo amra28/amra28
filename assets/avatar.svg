@@ -1,44 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Amirhosein Rabei Monogram Avatar">
-  <title>Amirhosein Rabei — Node Architecture Avatar</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Amirhosein Rabei — Holographic Spatial AR &amp; Cloud Architect Emblem">
+  <title>Amirhosein Rabei — Spatial Mission Control Avatar</title>
   <defs>
-    <radialGradient id="bgGlow" cx="50%" cy="45%" r="60%">
-      <stop offset="0%" stop-color="#172036"/>
-      <stop offset="100%" stop-color="#090B10"/>
+    <radialGradient id="hudBg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#0F2142"/>
+      <stop offset="55%" stop-color="#081124"/>
+      <stop offset="100%" stop-color="#040812"/>
     </radialGradient>
-    <linearGradient id="amberLine" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFD000"/>
-      <stop offset="100%" stop-color="#F59E0B"/>
-    </linearGradient>
-    <linearGradient id="cyanLine" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#00E5FF"/>
+    <linearGradient id="iceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF"/>
       <stop offset="100%" stop-color="#3B82F6"/>
     </linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="12" cy="12" r="1.2" fill="#232D42"/>
-    </pattern>
+    <linearGradient id="indigoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#C084FC"/>
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#00F0FF"/>
+    </linearGradient>
   </defs>
 
-  <circle cx="200" cy="200" r="196" fill="url(#bgGlow)" stroke="#232D42" stroke-width="4"/>
-  <circle cx="200" cy="200" r="188" fill="url(#grid)" opacity="0.75"/>
+  <!-- Deep Space Midnight Canvas -->
+  <rect width="400" height="400" fill="url(#hudBg)"/>
 
-  <!-- Subtle AR spatial frame corners -->
-  <path d="M 88 108 L 88 88 L 108 88 M 292 88 L 312 88 L 312 108 M 88 292 L 88 312 L 108 312 M 292 312 L 312 312 L 312 292"
-        fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+  <!-- Outer HUD Radar Ring & Segmented Arcs -->
+  <circle cx="200" cy="200" r="186" fill="none" stroke="#162B4D" stroke-width="2"/>
+  <circle cx="200" cy="200" r="172" fill="none" stroke="#1E3A6A" stroke-width="1.5" stroke-dasharray="18 10 4 10"/>
+  <path d="M 200 14 A 186 186 0 0 1 361 107" fill="none" stroke="#00F0FF" stroke-width="3.5" stroke-linecap="round" opacity="0.85"/>
+  <path d="M 200 386 A 186 186 0 0 1 39 293" fill="none" stroke="#818CF8" stroke-width="3.5" stroke-linecap="round" opacity="0.8"/>
 
-  <!-- Stylized 'A' + 'R' connected workflow graph -->
-  <!-- Left 'A' structure in Golden Amber -->
-  <path d="M 106 284 L 158 118 L 210 284" fill="none" stroke="url(#amberLine)" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 126 226 L 230 226" fill="none" stroke="url(#amberLine)" stroke-width="16" stroke-linecap="round"/>
+  <!-- Isometric 3D Spatial Hologram Hexagon / Cube Frame -->
+  <polygon points="200,56 324,128 324,272 200,344 76,272 76,128" fill="#09152B" fill-opacity="0.65" stroke="#1E407A" stroke-width="2"/>
+  <polyline points="76,128 200,200 324,128" fill="none" stroke="#173260" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <line x1="200" y1="200" x2="200" y2="344" stroke="#173260" stroke-width="1.5" stroke-dasharray="5 5"/>
 
-  <!-- Right 'R' loop & leg branching as workflow curves in Cyber Cyan & Violet -->
-  <path d="M 210 118 L 266 118 C 304 118 304 196 266 196 L 210 196" fill="none" stroke="url(#cyanLine)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M 244 196 C 266 196 278 242 302 284" fill="none" stroke="#A855F7" stroke-width="18" stroke-linecap="round"/>
-  <path d="M 210 118 L 210 284" fill="none" stroke="url(#cyanLine)" stroke-width="18" stroke-linecap="round"/>
+  <!-- Corner Holographic Vertices -->
+  <circle cx="200" cy="56" r="5" fill="#00F0FF"/>
+  <circle cx="324" cy="128" r="4.5" fill="#38BDF8"/>
+  <circle cx="324" cy="272" r="4.5" fill="#818CF8"/>
+  <circle cx="200" cy="344" r="5" fill="#34D399"/>
+  <circle cx="76" cy="272" r="4.5" fill="#818CF8"/>
+  <circle cx="76" cy="128" r="4.5" fill="#00F0FF"/>
 
-  <!-- Node Connection Ports -->
-  <circle cx="158" cy="118" r="12" fill="#090B10" stroke="#FFD000" stroke-width="6"/>
-  <circle cx="106" cy="284" r="11" fill="#FFD000"/>
-  <circle cx="210" cy="196" r="11" fill="#090B10" stroke="#00E5FF" stroke-width="6"/>
-  <circle cx="302" cy="284" r="12" fill="#A855F7"/>
-  <circle cx="288" cy="156" r="9" fill="#10B981"/>
+  <!-- Futuristic Sharp Geometric 'A' (Left, Ice Cyan -> Azure) -->
+  <path d="M 102 266 L 148 134 L 194 266" fill="none" stroke="url(#iceGrad)" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 122 222 L 174 222" fill="none" stroke="url(#emeraldGrad)" stroke-width="13" stroke-linecap="round"/>
+
+  <!-- Futuristic Sharp Geometric 'R' (Right, Electric Indigo / Plasma Violet + Cyan Stem) -->
+  <path d="M 222 134 L 222 266" fill="none" stroke="url(#iceGrad)" stroke-width="17" stroke-linecap="round"/>
+  <path d="M 222 134 L 266 134 C 306 134 306 198 266 198 L 222 198" fill="none" stroke="url(#indigoGrad)" stroke-width="16.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 256 198 L 298 266" fill="none" stroke="url(#emeraldGrad)" stroke-width="16.5" stroke-linecap="round"/>
+
+  <!-- Laser Scanline Bar Accent -->
+  <line x1="88" y1="198" x2="312" y2="198" stroke="#00F0FF" stroke-width="1.5" stroke-opacity="0.38"/>
+  <circle cx="148" cy="134" r="4.5" fill="#040812"/>
+  <circle cx="298" cy="266" r="4.5" fill="#34D399"/>
 </svg>

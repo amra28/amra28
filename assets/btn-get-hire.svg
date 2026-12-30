@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 54" width="212" height="54" role="img" aria-label="GET /amir/hire">
-  <title>GET /amir/hire — Role fit, availability &amp; direct interview fast-track</title>
-  <rect x="1" y="1" width="210" height="52" rx="11" fill="#171309" stroke="#FFD000" stroke-opacity="0.65" stroke-width="1.3"/>
-  <rect x="14" y="11" width="38" height="17" rx="4" fill="#362707"/>
-  <text x="20" y="23" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" font-weight="700" fill="#FFD000">GET</text>
-  <text x="59" y="23.5" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700" fill="#FEF3C7">/amir/hire</text>
-  <text x="15" y="42" font-family="'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#FDE68A">Role fit &amp; hiring fast-track ↗</text>
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 226 54" width="226" height="54" role="img" aria-label="amara match --recruiter">
+  <rect x="1" y="1" width="224" height="52" rx="11" fill="#071124" stroke="#34D399" stroke-opacity="0.6" stroke-width="1.3"/>
+  <line x1="16" y1="1.5" x2="112" y2="1.5" stroke="#34D399" stroke-width="2"/>
+  <text x="14" y="23" font-family="'Cascadia Code', Consolas, monospace" font-size="10.8" font-weight="700" fill="#34D399">&gt;_</text>
+  <text x="36" y="23" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" fill="#F8FAFC">match --recruiter</text>
+  <text x="14" y="41" font-family="'Segoe UI', Roboto, sans-serif" font-size="10.3" fill="#8AA8D0">Role fit &amp; hiring fast-track ↗</text>
 </svg>

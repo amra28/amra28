@@ -1,4 +1,4 @@
-name: Interactive Profile API & Live Guestbook
+name: Spatial Interactive Arena (AI Game, Endorsements & CLI)
 
 on:
   issues:
@@ -13,13 +13,8 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  handle-api-request:
+  run-interactive-engine:
     runs-on: ubuntu-latest
-    if: >-
-      startsWith( github.event.issue.title, 'GET /amir/' ) ||
-      startsWith( github.event.issue.title, 'POST /amir/' ) ||
-      startsWith( github.event.issue.title, 'get /amir/' ) ||
-      startsWith( github.event.issue.title, 'post /amir/' )
     steps:
       - name: Checkout main branch
         uses: actions/checkout@v4
@@ -42,10 +37,11 @@ jobs:
             git init
             git checkout --orphan output
             git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
-            cp ../assets/guestbook.svg ./guestbook.svg
+            cp ../assets/guestbook.svg ../assets/endorsements.svg ../assets/game-scoreboard.svg ./
+            cp ../assets/game-cell-*.svg ./
           fi
 
-      - name: Process API endpoint & update guestbook if applicable
+      - name: Execute Minimax Game / Endorsement / CLI Handler
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPO_FULL_NAME: ${{ github.repository }}
@@ -53,20 +49,19 @@ jobs:
           ISSUE_TITLE: ${{ github.event.issue.title }}
           ISSUE_BODY: ${{ github.event.issue.body }}
           ISSUE_USER: ${{ github.event.issue.user.login }}
-          GUESTBOOK_JSON_PATH: output_dir/guestbook.json
-          GUESTBOOK_SVG_PATH: output_dir/guestbook.svg
-          GUESTBOOK_UPDATED_FLAG: output_dir/.guestbook_updated
+          OUTPUT_BRANCH_DIR: output_dir
+          OUTPUT_UPDATED_FLAG: output_dir/.output_updated
         run: |
           python3 scripts/handle_api_issue.py
 
-      - name: Commit updated guestbook SVG to output branch
+      - name: Commit updated interactive SVGs & state to output branch
         run: |
-          if [ -f output_dir/.guestbook_updated ]; then
-            rm -f output_dir/.guestbook_updated
+          if [ -f output_dir/.output_updated ]; then
+            rm -f output_dir/.output_updated
             cd output_dir
-            git add guestbook.svg guestbook.json
+            git add *.svg *.json 2>/dev/null || true
             if ! git diff --cached --quiet; then
-              git commit -m "feat(guestbook): add visitor entry"
+              git commit -m "feat(arena): update live interactive profile state"
               git push -u origin output
             fi
           fi

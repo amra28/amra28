@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 398" width="960" height="398" role="img" aria-label="4-Quadrant Engineering Bento Dashboard: CTO at Anatomyar (130K+ students), 4x National &amp; UNESCO Awards, Senior Software Engineer at Hummin Robotics (Telesk Studio), and Full-Spectrum Tech Radar">
+  <title>Engineering Bento Cockpit — Experience, UNESCO Awards, Robotics &amp; Tech Radar</title>
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    </style>
+    <linearGradient id="bentoBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060C19"/>
+      <stop offset="100%" stop-color="#091326"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="956" height="394" rx="18" fill="url(#bentoBg)" stroke="#182E52" stroke-width="1.5"/>
+
+  <!-- BENTO 1 (TOP-LEFT WIDE): CTO @ ANATOMYAR -->
+  <rect x="18" y="18" width="568" height="180" rx="14" fill="#0A162B" stroke="#1E3B68" stroke-width="1.2"/>
+  <rect x="18" y="18" width="180" height="3" rx="1.5" fill="#00F0FF"/>
+  <text x="36" y="42" class="mono" font-size="10" font-weight="700" fill="#38BDF8">01 // PRODUCTION LEADERSHIP · NOV 2021 – PRESENT (5+ YRS · HYBRID)</text>
+  <text x="36" y="68" class="sans" font-size="19" font-weight="800" fill="#F8FAFC">CTO &amp; Lead Developer · Anatomyar EdTech</text>
+
+  <rect x="424" y="28" width="144" height="24" rx="12" fill="#072227" stroke="#00F0FF" stroke-opacity="0.45"/>
+  <text x="438" y="44" class="mono" font-size="9.5" font-weight="700" fill="#67E8F9">GRADE-1 ACCREDITED</text>
+
+  <text x="36" y="94" class="sans" font-size="11.8" fill="#CBD5E1">• Led prototype-to-launch across <tspan fill="#00F0FF" font-weight="700">130K+ students</tspan>, <tspan fill="#7DD3FC" font-weight="700">14K+ teachers</tspan> &amp; <tspan fill="#7DD3FC" font-weight="700">1,200+ schools</tspan> nationwide</text>
+  <text x="36" y="116" class="sans" font-size="11.8" fill="#CBD5E1">• Built Unity &amp; C# apps (Vuforia, AR Foundation → custom in-house <tspan fill="#A5B4FC" font-weight="700">AI &amp; Computer Vision AR engine</tspan>)</text>
+  <text x="36" y="138" class="sans" font-size="11.8" fill="#94A3B8">• Shipped 5 offline Android/iOS editions integrated with VR headsets, smart boards &amp; custom smart T-shirt</text>
+  <text x="36" y="160" class="sans" font-size="11.8" fill="#94A3B8">• Architected production <tspan fill="#C4B5FD" font-weight="600">ASP.NET Core + SQL Server</tspan> backend; accredited by Ministry of Education</text>
+
+  <!-- BENTO 2 (TOP-RIGHT): 4x NATIONAL & UNESCO HONORS -->
+  <rect x="600" y="18" width="342" height="180" rx="14" fill="#0A162B" stroke="#1E3B68" stroke-width="1.2"/>
+  <rect x="600" y="18" width="140" height="3" rx="1.5" fill="#10B981"/>
+  <text x="618" y="42" class="mono" font-size="10" font-weight="700" fill="#34D399">02 // HONORS &amp; RECOGNITION</text>
+
+  <rect x="618" y="54" width="306" height="32" rx="7" fill="#072122" stroke="#10B981" stroke-opacity="0.45"/>
+  <text x="628" y="68" class="mono" font-size="9" font-weight="700" fill="#34D399">FEB 2025 · UNESCO CHAIR</text>
+  <text x="628" y="81" class="sans" font-size="11" font-weight="700" fill="#ECFDF5">Outstanding Achievement · 2nd e-Learning Prize</text>
+
+  <rect x="618" y="92" width="306" height="29" rx="7" fill="#0D1C36" stroke="#1E3A66"/>
+  <text x="628" y="110" class="sans" font-size="10.8" font-weight="600" fill="#E2E8F0"><tspan fill="#38BDF8" class="mono" font-size="9.5">2024</tspan> · 2nd + Special Innovation · Bu-Ali Sina</text>
+
+  <rect x="618" y="126" width="306" height="29" rx="7" fill="#0D1C36" stroke="#1E3A66"/>
+  <text x="628" y="144" class="sans" font-size="10.8" font-weight="600" fill="#E2E8F0"><tspan fill="#818CF8" class="mono" font-size="9.5">2024</tspan> · Superior Tech Award · Sharif Univ. Event</text>
+
+  <rect x="618" y="160" width="306" height="28" rx="7" fill="#0D1C36" stroke="#1E3A66"/>
+  <text x="628" y="178" class="sans" font-size="10.8" font-weight="600" fill="#E2E8F0"><tspan fill="#F43F5E" class="mono" font-size="9.5">2023</tspan> · 1st Place · Sheikh-ol-Raees National Fest</text>
+
+  <!-- BENTO 3 (BOTTOM-LEFT): ROBOTICS & OTHER ROLES -->
+  <rect x="18" y="212" width="376" height="168" rx="14" fill="#0A162B" stroke="#1E3B68" stroke-width="1.2"/>
+  <rect x="18" y="212" width="140" height="3" rx="1.5" fill="#818CF8"/>
+  <text x="36" y="236" class="mono" font-size="10" font-weight="700" fill="#A5B4FC">03 // ROBOTICS &amp; ECOSYSTEM</text>
+  <text x="36" y="260" class="sans" font-size="16" font-weight="800" fill="#F8FAFC">Senior Eng · Hummin Robotic Co</text>
+  <text x="36" y="280" class="sans" font-size="11.3" fill="#CBD5E1">Building <tspan fill="#38BDF8" font-weight="700">Telesk Studio</tspan>: extending Scratch&apos;s engine to</text>
+  <text x="36" y="297" class="sans" font-size="11.3" fill="#94A3B8">program microcontrollers &amp; sensors with visual blocks.</text>
+
+  <line x1="36" y1="312" x2="376" y2="312" stroke="#182F54"/>
+  <text x="36" y="331" class="mono" font-size="10" fill="#CBD5E1"><tspan fill="#34D399" font-weight="700">AvayeSahand</tspan> · Tech Inspector  |  <tspan fill="#C084FC" font-weight="700">Aizheimer</tspan> · Web</text>
+  <text x="36" y="351" class="mono" font-size="10" fill="#93C5FD">🎓 B.Sc. Computer Engineering · Urmia University</text>
+  <text x="36" y="368" class="mono" font-size="9.5" fill="#64748B">Languages: Persian · Azerbaijani · Turkish · English</text>
+
+  <!-- BENTO 4 (BOTTOM-RIGHT WIDE): TECH RADAR MATRIX -->
+  <rect x="408" y="212" width="534" height="168" rx="14" fill="#0A162B" stroke="#1E3B68" stroke-width="1.2"/>
+  <rect x="408" y="212" width="160" height="3" rx="1.5" fill="#F43F5E"/>
+  <text x="426" y="236" class="mono" font-size="10" font-weight="700" fill="#FDA4AF">04 // FULL-SPECTRUM TECH RADAR</text>
+
+  <!-- Row 1: .NET & Distributed -->
+  <g transform="translate(426, 249)">
+    <rect x="0" y="0" width="42" height="24" rx="6" fill="#131E3A" stroke="#6366F1"/><text x="11" y="16" class="mono" font-size="10.5" font-weight="700" fill="#E0E7FF">C#</text>
+    <rect x="48" y="0" width="68" height="24" rx="6" fill="#131E3A" stroke="#6366F1"/><text x="58" y="16" class="mono" font-size="10.5" font-weight="700" fill="#E0E7FF">.NET 10</text>
+    <rect x="122" y="0" width="98" height="24" rx="6" fill="#131E3A" stroke="#6366F1"/><text x="131" y="16" class="mono" font-size="10.2" font-weight="700" fill="#E0E7FF">ASP.NET Core</text>
+    <rect x="226" y="0" width="76" height="24" rx="6" fill="#0F1C34" stroke="#254272"/><text x="235" y="16" class="mono" font-size="10" fill="#CBD5E1">YARP 2.2</text>
+    <rect x="308" y="0" width="84" height="24" rx="6" fill="#0F1C34" stroke="#254272"/><text x="317" y="16" class="mono" font-size="10" fill="#CBD5E1">Clean Arch</text>
+    <rect x="398" y="0" width="102" height="24" rx="6" fill="#0F1C34" stroke="#254272"/><text x="406" y="16" class="mono" font-size="9.8" fill="#CBD5E1">EF Core/Dapper</text>
+  </g>
+
+  <!-- Row 2: Spatial AR & AI -->
+  <g transform="translate(426, 283)">
+    <rect x="0" y="0" width="88" height="24" rx="6" fill="#092436" stroke="#00F0FF" stroke-opacity="0.7"/><text x="10" y="16" class="mono" font-size="10.2" font-weight="700" fill="#CFFAFE">Unity 3D/2D</text>
+    <rect x="94" y="0" width="104" height="24" rx="6" fill="#092436" stroke="#00F0FF" stroke-opacity="0.7"/><text x="103" y="16" class="mono" font-size="10.2" font-weight="700" fill="#CFFAFE">AR Foundation</text>
+    <rect x="204" y="0" width="68" height="24" rx="6" fill="#092436" stroke="#00F0FF" stroke-opacity="0.7"/><text x="214" y="16" class="mono" font-size="10.2" font-weight="700" fill="#CFFAFE">Vuforia</text>
+    <rect x="278" y="0" width="118" height="24" rx="6" fill="#0F1C34" stroke="#254272"/><text x="287" y="16" class="mono" font-size="10" fill="#CBD5E1">Computer Vision</text>
+    <rect x="402" y="0" width="98" height="24" rx="6" fill="#0F1C34" stroke="#254272"/><text x="411" y="16" class="mono" font-size="10" fill="#CBD5E1">ML.NET · VR</text>
+  </g>
+
+  <!-- Row 3: Data, Security & Web -->
+  <g transform="translate(426, 317)">
+    <rect x="0" y="0" width="86" height="24" rx="6" fill="#092422" stroke="#10B981" stroke-opacity="0.7"/><text x="10" y="16" class="mono" font-size="10.2" font-weight="700" fill="#D1FAE5">SQL Server</text>
+    <rect x="92" y="0" width="88" height="24" rx="6" fill="#092422" stroke="#10B981" stroke-opacity="0.7"/><text x="101" y="16" class="mono" font-size="10.2" font-weight="700" fill="#D1FAE5">PostgreSQL</text>
+    <rect x="186" y="0" width="84" height="24" rx="6" fill="#092422" stroke="#10B981" stroke-opacity="0.7"/><text x="196" y="16" class="mono" font-size="10.2" font-weight="700" fill="#D1FAE5">Redis Lua</text>
+    <rect x="276" y="0" width="106" height="24" rx="6" fill="#0F1C34" stroke="#254272"/><text x="285" y="16" class="mono" font-size="9.8" fill="#CBD5E1">AES-256 · HMAC</text>
+    <rect x="388" y="0" width="112" height="24" rx="6" fill="#0F1C34" stroke="#254272"/><text x="396" y="16" class="mono" font-size="9.8" fill="#CBD5E1">React 18 · TS 5</text>
+  </g>
+
+  <text x="426" y="364" class="mono" font-size="9.5" fill="#64748B">OBSERVABILITY &amp; OPS: OpenTelemetry · Docker · GitHub Actions CI/CD · k6 Load Testing · SOLID / DDD</text>
+</svg>

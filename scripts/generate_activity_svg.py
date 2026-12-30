@@ -1,8 +1,7 @@
 #!/usr/bin/env python3
 """
-Generates a custom 12-month LED Contribution Matrix + Weekly Velocity Sparkline SVG
-matching Amirhosein Rabei's dark architecture blueprint theme.
-Zero third-party dependencies (Python 3 stdlib only).
+Generates the 12-month Spatial Aurora Contribution Radar + Weekly Velocity Waveform SVG
+for Amirhosein Rabei's GitHub Profile (Python 3 stdlib only).
 """
 
 import datetime as dt
@@ -10,7 +9,6 @@ import html
 import json
 import os
 import sys
-import urllib.error
 import urllib.request
 
 
@@ -42,7 +40,7 @@ def fetch_calendar(username: str, token: str):
         headers={
             "Authorization": f"Bearer {token}",
             "Content-Type": "application/json",
-            "User-Agent": "Amirhosein-Profile-LED-Generator",
+            "User-Agent": "Amara-Spatial-Radar/10.4",
         },
         method="POST",
     )
@@ -56,24 +54,22 @@ def fetch_calendar(username: str, token: str):
             .get("contributionCalendar")
         )
     except Exception as exc:
-        print(f"[warn] GraphQL fetch failed ({exc}); falling back to synthetic preview.", file=sys.stderr)
+        print(f"[warn] GraphQL fetch failed ({exc}); using synthetic radar.", file=sys.stderr)
         return None
 
 
 def synthetic_calendar():
     today = dt.date.today()
     start = today - dt.timedelta(days=52 * 7 - 1)
-    weeks = []
     pattern = [0, 2, 4, 1, 6, 3, 0, 5, 8, 2, 3, 11, 4, 1, 0, 3, 7, 5, 2, 9]
-    total = 0
-    idx = 0
+    weeks, total, idx = [], 0, 0
     for w in range(52):
         days = []
         for d in range(7):
             cur = start + dt.timedelta(days=w * 7 + d)
             val = pattern[(idx + w * 3 + d * 2) % len(pattern)]
             if d in (5, 6) and val > 4:
-                val = val // 2
+                val //= 2
             total += val
             days.append({"contributionCount": val, "date": cur.isoformat()})
             idx += 1
@@ -81,129 +77,93 @@ def synthetic_calendar():
     return {"totalContributions": total, "weeks": weeks}
 
 
-def pick_led_color(count: int, max_day: int) -> str:
+def pick_color(count: int, max_day: int) -> str:
     if count <= 0:
-        return "#151B2B"
+        return "#101E38"
     if max_day <= 1:
-        return "#00E5FF"
-    ratio = count / max_day
-    if ratio < 0.25:
-        return "#0E4F63"
-    if ratio < 0.50:
-        return "#0299BA"
-    if ratio < 0.78:
-        return "#00E5FF"
-    return "#FFD000"
-
-
-def compute_stats(weeks):
-    flat = [day for w in weeks for day in w.get("contributionDays", [])]
-    longest = 0
-    current = 0
-    busiest = 0
-    for day in flat:
-        c = int(day.get("contributionCount", 0))
-        if c > busiest:
-            busiest = c
-        if c > 0:
-            current += 1
-            if current > longest:
-                longest = current
-        else:
-            current = 0
-    weekly_totals = [
-        sum(int(d.get("contributionCount", 0)) for d in w.get("contributionDays", []))
-        for w in weeks
-    ]
-    return longest, busiest, weekly_totals
+        return "#00F0FF"
+    r = count / max_day
+    if r < 0.25:
+        return "#133E68"
+    if r < 0.52:
+        return "#1D6FA8"
+    if r < 0.80:
+        return "#00F0FF"
+    return "#34D399"
 
 
 def render_svg(calendar: dict, username: str) -> str:
     weeks = calendar.get("weeks", [])[-52:]
     total = int(calendar.get("totalContributions", 0))
-    longest, busiest, weekly = compute_stats(weeks)
+    flat = [d for w in weeks for d in w.get("contributionDays", [])]
+    longest = cur = busiest = 0
+    for d in flat:
+        c = int(d.get("contributionCount", 0))
+        busiest = max(busiest, c)
+        cur = cur + 1 if c > 0 else 0
+        longest = max(longest, cur)
+
+    weekly = [sum(int(d.get("contributionCount", 0)) for d in w.get("contributionDays", [])) for w in weeks]
     updated = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d UTC")
 
     cells = []
-    start_x = 32
-    start_y = 74
-    step = 10.6
     for col, week in enumerate(weeks):
         for row, day in enumerate(week.get("contributionDays", [])[:7]):
             cnt = int(day.get("contributionCount", 0))
-            color = pick_led_color(cnt, max(busiest, 4))
-            cx = start_x + col * step
-            cy = start_y + row * 12.5
-            cells.append(
-                f'<rect x="{cx:.1f}" y="{cy:.1f}" width="7.8" height="7.8" rx="2.2" fill="{color}"/>'
-            )
+            fill = pick_color(cnt, max(busiest, 4))
+            cx = 32.0 + col * 11.0
+            cy = 74.0 + row * 12.5
+            cells.append(f'<rect x="{cx:.1f}" y="{cy:.1f}" width="8.0" height="8.0" rx="2.3" fill="{fill}"/>')
 
-    # Sparkline box on the right: x=614..888, y=72..156
-    sp_x0, sp_w = 620.0, 260.0
-    sp_y0, sp_h = 82.0, 68.0
+    sp_x0, sp_w, sp_y0, sp_h = 636.0, 282.0, 82.0, 68.0
     max_w = max(weekly) if weekly and max(weekly) > 0 else 1
-    pts = []
-    for i, val in enumerate(weekly):
-        px = sp_x0 + (i / max(len(weekly) - 1, 1)) * sp_w
-        py = sp_y0 + sp_h - (val / max_w) * sp_h
-        pts.append((px, py))
-
+    pts = [
+        (sp_x0 + (i / max(len(weekly) - 1, 1)) * sp_w, sp_y0 + sp_h - (v / max_w) * sp_h)
+        for i, v in enumerate(weekly)
+    ]
     poly = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
-    area = (
-        f"M {sp_x0:.1f} {sp_y0 + sp_h:.1f} "
-        + " ".join(f"L {x:.1f} {y:.1f}" for x, y in pts)
-        + f" L {sp_x0 + sp_w:.1f} {sp_y0 + sp_h:.1f} Z"
-    )
-    last_x, last_y = pts[-1] if pts else (sp_x0 + sp_w, sp_y0 + sp_h)
+    area = f"M {sp_x0:.1f} {sp_y0 + sp_h:.1f} " + " ".join(f"L {x:.1f} {y:.1f}" for x, y in pts) + f" L {sp_x0 + sp_w:.1f} {sp_y0 + sp_h:.1f} Z"
+    lx, ly = pts[-1] if pts else (sp_x0 + sp_w, sp_y0 + sp_h)
     safe_user = html.escape(username or "amirhosein")
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 206" width="920" height="206" role="img" aria-label="12-month GitHub activity LED panel: {total} contributions, longest streak {longest} days, busiest day {busiest}">
-  <title>Activity LED Telemetry — {safe_user}</title>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 206" width="960" height="206" role="img" aria-label="12-Month Spatial Aurora Contribution Radar: {total} contributions">
+  <title>Spatial Contribution Radar — {safe_user}</title>
   <defs>
     <style>
       .sans {{ font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }}
       .mono {{ font-family: 'Cascadia Code', 'JetBrains Mono', 'Fira Code', Consolas, monospace; }}
     </style>
-    <linearGradient id="sparkFill" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#00E5FF" stop-opacity="0.0"/>
+    <linearGradient id="auroraSpark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0.0"/>
     </linearGradient>
-    <pattern id="ledGrid" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="10" cy="10" r="1" fill="#1C2335"/>
-    </pattern>
   </defs>
+  <rect x="2" y="2" width="956" height="202" rx="16" fill="#070F20" stroke="#1E3B68" stroke-width="1.4"/>
+  <text x="28" y="34" class="sans" font-size="18.5" font-weight="800" fill="#F8FAFC">Spatial Contribution Radar</text>
+  <text x="282" y="33" class="mono" font-size="10.8" fill="#00F0FF">{total} contributions</text>
+  <text x="412" y="33" class="mono" font-size="10.8" fill="#7FA1C9">· streak {longest}d · peak day {busiest}</text>
+  <text x="772" y="33" class="mono" font-size="10" fill="#64748B">synced {updated}</text>
 
-  <rect x="2" y="2" width="916" height="202" rx="16" fill="#0B0D13" stroke="#1E2638" stroke-width="1.5"/>
-  <rect x="3" y="3" width="914" height="200" rx="15" fill="url(#ledGrid)"/>
-
-  <text x="30" y="35" class="sans" font-size="19" font-weight="800" fill="#F8FAFC">Contribution Telemetry</text>
-  <text x="256" y="34" class="mono" font-size="11.2" fill="#38BDF8">{total} contributions</text>
-  <text x="382" y="34" class="mono" font-size="11.2" fill="#94A3B8">· longest streak {longest}d · peak day {busiest}</text>
-  <text x="738" y="34" class="mono" font-size="10.2" fill="#64748B">synced {updated}</text>
-
-  <!-- 52 x 7 LED Matrix -->
-  <rect x="22" y="54" width="574" height="122" rx="11" fill="#0F131E" stroke="#222B40"/>
+  <rect x="22" y="52" width="594" height="124" rx="11" fill="#050B18" stroke="#19325A"/>
   {"".join(cells)}
 
-  <!-- Legend -->
-  <text x="32" y="191" class="mono" font-size="9.8" fill="#64748B">12-month daily LED matrix (auto-updated via GitHub Actions)</text>
-  <g transform="translate(454, 182)">
-    <text x="0" y="9" class="mono" font-size="9.5" fill="#64748B">idle</text>
-    <rect x="28" y="1" width="8" height="8" rx="2" fill="#151B2B"/>
-    <rect x="40" y="1" width="8" height="8" rx="2" fill="#0E4F63"/>
-    <rect x="52" y="1" width="8" height="8" rx="2" fill="#0299BA"/>
-    <rect x="64" y="1" width="8" height="8" rx="2" fill="#00E5FF"/>
-    <rect x="76" y="1" width="8" height="8" rx="2" fill="#FFD000"/>
-    <text x="90" y="9" class="mono" font-size="9.5" fill="#FBBF24">peak</text>
+  <text x="30" y="191" class="mono" font-size="9.5" fill="#64748B">daily commit density matrix · zero main-branch commit noise</text>
+  <g transform="translate(470, 182)">
+    <text x="0" y="9" class="mono" font-size="9.5" fill="#64748B">low</text>
+    <rect x="26" y="1" width="8" height="8" rx="2" fill="#101E38"/>
+    <rect x="38" y="1" width="8" height="8" rx="2" fill="#133E68"/>
+    <rect x="50" y="1" width="8" height="8" rx="2" fill="#1D6FA8"/>
+    <rect x="62" y="1" width="8" height="8" rx="2" fill="#00F0FF"/>
+    <rect x="74" y="1" width="8" height="8" rx="2" fill="#34D399"/>
+    <text x="88" y="9" class="mono" font-size="9.5" fill="#34D399">peak</text>
   </g>
 
-  <!-- Weekly Sparkline Panel -->
-  <rect x="608" y="54" width="286" height="122" rx="11" fill="#0F131E" stroke="#222B40"/>
-  <text x="622" y="73" class="mono" font-size="10" font-weight="600" fill="#94A3B8">weekly velocity · 52w trend</text>
-  <path d="{area}" fill="url(#sparkFill)"/>
-  <polyline points="{poly}" fill="none" stroke="#00E5FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="{last_x:.1f}" cy="{last_y:.1f}" r="3.8" fill="#FFD000"/>
-  <text x="622" y="166" class="mono" font-size="9.5" fill="#64748B">peak week: {max_w} commits · branch: output</text>
+  <rect x="626" y="52" width="310" height="124" rx="11" fill="#050B18" stroke="#19325A"/>
+  <text x="640" y="72" class="mono" font-size="10" font-weight="700" fill="#8AA8D0">WEEKLY VELOCITY WAVEFORM</text>
+  <path d="{area}" fill="url(#auroraSpark)"/>
+  <polyline points="{poly}" fill="none" stroke="#00F0FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="{lx:.1f}" cy="{ly:.1f}" r="4" fill="#34D399"/>
+  <text x="640" y="166" class="mono" font-size="9.5" fill="#64748B">peak week: {max_w} commits · branch: output</text>
 </svg>
 """
 
@@ -211,10 +171,7 @@ def render_svg(calendar: dict, username: str) -> str:
 def main():
     out_path = sys.argv[1] if len(sys.argv) > 1 else "assets/activity-led.svg"
     username = os.environ.get("GITHUB_REPOSITORY_OWNER", "").strip()
-    token = (
-        os.environ.get("METRICS_TOKEN", "").strip()
-        or os.environ.get("GITHUB_TOKEN", "").strip()
-    )
+    token = os.environ.get("METRICS_TOKEN", "").strip() or os.environ.get("GITHUB_TOKEN", "").strip()
     cal = fetch_calendar(username, token) or synthetic_calendar()
     svg = render_svg(cal, username or "Amirhosein Rabei")
     os.makedirs(os.path.dirname(os.path.abspath(out_path)), exist_ok=True)
